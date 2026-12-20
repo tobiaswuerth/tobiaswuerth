@@ -1,3 +1,1 @@
-- 👋 Hi, I’m @tobiaswuerth
-- 👀 I’m interested in art, philosophy, psychology, literature and tech.
-- 🌱 I’m currently learning code-art.
+I’m interested in AI, tech, art, music, nature, philosophy and psychology
